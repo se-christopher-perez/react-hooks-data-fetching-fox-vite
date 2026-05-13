@@ -9,25 +9,7 @@ function FoxImage() {
 
   useEffect(() => {
 
-    fetch(API_URL)
-      .then(r => {
-
-        if (!r.ok) {
-
-          console.log("Error")
-
-        }
-
-        return r.json()
-
-      })
-      .then(data => {
-
-        setLoading(false)
-        setImage(data.image)
-
-      })
-      .catch(error => console.log(error))
+    fetchFox()
 
   }, [])
 
